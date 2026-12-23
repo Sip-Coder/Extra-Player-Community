@@ -15,6 +15,8 @@ test('each world has reachable stories and every shot targets a story', async ({
     }
     for (const [, goal, shots] of stage.scenarios) {
       expect(goal).toBeTruthy()
+      expect(shots).toHaveLength(stage.stories.length)
+      expect(new Set(shots.map(([id]) => id)).size).toBe(stage.stories.length)
       for (const [id] of shots) expect(stage.stories[id]).toBeDefined()
     }
   }
@@ -28,6 +30,40 @@ test('each world has reachable stories and every shot targets a story', async ({
   await page.locator('#restore').click()
   await expect(page.locator('nav')).toBeVisible()
   expect(errors).toEqual([])
+})
+
+test('autoplay visits every story pin in order on every stage and scenario', async ({ page }) => {
+  test.setTimeout(120_000)
+  await page.clock.install()
+  await page.goto('/')
+  for (const stage of stages) {
+    await page.getByRole('button', { name: stage.name, exact: true }).click()
+    for (let scenarioIndex = 0; scenarioIndex < stage.scenarios.length; scenarioIndex++) {
+      if (scenarioIndex > 0) {
+        await page.locator('#director').click()
+        await page.locator('#scenario-choice').selectOption(String(scenarioIndex))
+      }
+      const shots = stage.scenarios[scenarioIndex][2]
+      await page.locator('#play').click()
+      const visited = []
+      for (let step = 0; step < shots.length; step++) {
+        await expect(page.locator('#panel .eyebrow')).toContainText(
+          `Scene ${step + 1} / ${stage.stories.length}`,
+        )
+        const pinName = stage.stories[shots[step][0]][0]
+        await expect(page.locator('.pin.active')).toHaveAccessibleName(pinName)
+        await expect(page.locator('#panel')).toContainText(shots[step][1])
+        visited.push(shots[step][0])
+        if (step < shots.length - 1) await page.clock.runFor(11_500)
+      }
+      expect(visited).toEqual(shots.map(([id]) => id))
+      expect(new Set(visited).size).toBe(stage.stories.length)
+      await page.clock.runFor(11_500)
+      await expect(page.locator('#panel .eyebrow')).toContainText('Complete')
+      await page.locator('#close').click()
+      await expect(page.locator('h1')).toHaveText(stage.name)
+    }
+  }
 })
 
 test('direct a different stage, pause and step between groups', async ({ page }) => {
@@ -63,5 +99,8 @@ test('phone copy stays onscreen and pins work by touch', async ({ browser, baseU
   await expect(page.locator('#panel')).toContainText('ExtraPlayer.ai is only the intro app')
   const pin = await page.locator('.pin.active').boundingBox()
   expect(pin.y + pin.height).toBeLessThan((await page.locator('#panel').boundingBox()).y)
+  await page.getByRole('button', { name: 'Nation', exact: true }).tap()
+  await page.getByRole('button', { name: 'Play scenario' }).tap()
+  await expect(page.locator('#panel .eyebrow')).toContainText('Scene 1 / 6')
   await page.close()
 })

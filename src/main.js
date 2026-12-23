@@ -80,7 +80,14 @@ let index = 0,
   timer
 const stage = () => stages[index]
 const tour = () => stage().scenarios[scenario]
-const shots = () => tour()[2]
+const shots = () => {
+  const scripted = tour()[2]
+  const seen = new Set(scripted.map(([id]) => id))
+  const missing = stage().stories.flatMap((story, id) =>
+    seen.has(id) ? [] : [[id, story[0], story[2]]],
+  )
+  return missing.length ? [...scripted, ...missing] : scripted
+}
 const number = (i) => String(i + 1).padStart(2, '0')
 const world = scene($('#world'), pause)
 
