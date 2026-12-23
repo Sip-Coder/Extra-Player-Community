@@ -1,5 +1,6 @@
 // Story coordinates are local to each miniature. A shot references a story
 // index, so guided playback and free exploration always use the same anchor.
+// Each scenario lists one shot per story pin so Play visits every stop in order.
 export const stages = [
   {
     name: 'Family',
@@ -44,9 +45,9 @@ export const stages = [
             'Carter and a new builder test three questions against a sample menu. When the answer isn’t on the menu, the helper should say so.',
           ],
           [
-            0,
+            2,
             'Show & share',
-            'Jonathan tries an unlisted drink in the live demo. The team saves the test notes in the Library and the reusable prompt in the Arsenal.',
+            'Jonathan tries an unlisted drink in the live demo. Newcomers Jack In to watch, and the team saves the test notes in the Library and the reusable prompt in the Arsenal.',
           ],
         ],
       ],
@@ -138,9 +139,9 @@ export const stages = [
             'For 55 minutes teams build their own practice sets. The guest moves between tables to help flag ambiguous questions.',
           ],
           [
-            0,
+            2,
             'Share',
-            'Teams demo their strongest questions. With permission, the guest’s examples join the session recap in the Library.',
+            'Teams demo their strongest questions. The host thanks the venue partner, and with permission the guest’s examples join the session recap in the Library.',
           ],
         ],
       ],
@@ -198,6 +199,11 @@ export const stages = [
             'Handoff',
             'After the client demo, builders document the lesson without client data. The next team can reproduce the test using the Library guide.',
           ],
+          [
+            3,
+            'Practice',
+            'A short workshop lets members run the same intake checklist on fictional jobs, so the next client pilot starts from a tested routine.',
+          ],
         ],
       ],
       [
@@ -218,6 +224,11 @@ export const stages = [
             1,
             'Publish',
             'The class adds a duplicate check and saves the workflow with sample inputs and expected results in the Arsenal.',
+          ],
+          [
+            2,
+            'Apply',
+            'A client team adapts the sales-summary toolkit for a local shop, using sample receipts and a human review step before anything is shared.',
           ],
         ],
       ],
@@ -273,7 +284,17 @@ export const stages = [
           [
             1,
             'Hand off',
-            'Los Angeles demonstrates a bilingual event guide built with the flagship team, then hands the feed to Phoenix.',
+            'Los Angeles demonstrates a bilingual event guide built with the flagship team, then hands the feed to Reno.',
+          ],
+          [
+            3,
+            'Coach',
+            'Reno mentors join the shared feed with a short troubleshooting tip the other chapters can reuse after the demo.',
+          ],
+          [
+            4,
+            'Review',
+            'Salt Lake City reviewers follow another chapter’s documentation live and flag any missing step before the showcase closes.',
           ],
           [
             2,
@@ -295,6 +316,16 @@ export const stages = [
             4,
             'Test',
             'Salt Lake City follows the guide from scratch. A missing time zone shifts the demo by an hour, so the team adds a check.',
+          ],
+          [
+            1,
+            'Design',
+            'Los Angeles pairs with the relay team to document the planner screens, so another chapter can follow the same demo plan.',
+          ],
+          [
+            2,
+            'Host',
+            'Phoenix hosts confirm venue notes and workshop supplies for the next synchronized night, reporting only what actually ran.',
           ],
           [
             0,
@@ -359,9 +390,24 @@ export const stages = [
             'A guest educator opens the summit with an accessible tutoring aid. Chapter teams try it in small groups before the showcase.',
           ],
           [
+            1,
+            'Chapter lab',
+            'Las Vegas mentors run a small-group lab so returning builders can try the tutoring aid before the national showcase.',
+          ],
+          [
             2,
             'Showcase',
             'A national partner hosts a hands-on exhibit. Builders demonstrate their own adaptations and explain where the tool still needs human help.',
+          ],
+          [
+            3,
+            'Library notes',
+            'Chapter teams add guest-approved recaps to the Library, crediting the builders and noting what to try differently.',
+          ],
+          [
+            4,
+            'Arsenal share',
+            'Maintainers pair the summit demo with a tested starter workflow in the Arsenal, using sample inputs only.',
           ],
           [
             5,
@@ -388,6 +434,21 @@ export const stages = [
             4,
             'Build',
             'Maintainers pair the lesson with a tested starter workflow from the Arsenal. The new chapter runs it and shares its improvements.',
+          ],
+          [
+            0,
+            'Showcase',
+            'New hosts watch a short summit demo so they can see how a local session still ends with real projects on stage.',
+          ],
+          [
+            2,
+            'Partners',
+            'A draft national partner conversation covers travel and venues. Education grants stay a research track, not guaranteed revenue.',
+          ],
+          [
+            5,
+            'Jack In',
+            'Visitors use ExtraPlayer.ai to find the new chapter’s first session, then Jack In to a specific project. Extra Player Community runs the program itself.',
           ],
         ],
       ],
