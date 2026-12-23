@@ -2,6 +2,25 @@
 
 A for-profit, project-based local AI community in **Las Vegas**. People and AI agents **Jack In** together, build real projects, and share what they learn.
 
+## Explore the 3D world
+
+The founders’ presentation is a standalone Three.js app, not the ExtraPlayer.ai onboarding site. Its five growth stages are inspired by Reid Hoffman and Chris Yeh’s *Blitzscaling: The Lightning-Fast Path to Building Massively Valuable Companies* (2018). The scenes, people depicted, metrics, chapter locations and partnerships are illustrative, not commitments or reports of current operations.
+
+With Node.js 22.12+ and npm:
+
+```sh
+npm ci
+npm run dev
+```
+
+Open `http://localhost:5173`. Drag to orbit, scroll or pinch to zoom, and choose **+** pins to read stories. Switch stages using the bottom controls or arrow keys. **Play scenario** starts a guided tour; the sliders beside it open the scenario director. Pick a stage and one of its scripted scenarios, inspect its goal and funding, then play or step through it. Use **H** for presentation mode and **Esc** to return. The world supports reduced motion and offers a reading view when WebGL 2 is unavailable.
+
+`npm run build` produces a static `dist/` directory with relative asset paths, including local fonts. Use `npm run preview` to check it on port 4173. Both servers respect `PORT`. Only `dist/` is needed on a static host; no backend or external services are required. Obtain founder approval before public release.
+
+Run `npx playwright install chromium` once, then `npm test` to build and test the production app on desktop and mobile. Alternatively set `CHROME_BIN` to an existing Chrome executable.
+
+The five stages, stories, shot sequences and illustrative metrics live in `src/stages.js`. `src/worlds.js` builds each miniature; `src/scene.js` handles lighting, navigation and projecting pins into the view.
+
 ## Mission
 
 Teach people AI by building with it. Every meetup and every project should leave members with something they made, a new connection, or a skill they can use the next day.
