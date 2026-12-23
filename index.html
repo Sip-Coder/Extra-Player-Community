@@ -10,7 +10,10 @@
   <body>
     <canvas id="sky" aria-hidden="true"></canvas>
     <div id="vignette"></div>
-    <canvas id="world" aria-label="Interactive Extra Player Community miniature. Drag to orbit, scroll or pinch to zoom."></canvas>
+    <canvas
+      id="world"
+      aria-label="Interactive Extra Player Community miniature. Drag to orbit, scroll or pinch to zoom."
+    ></canvas>
     <div id="pins"></div>
     <header>
       <div class="brand">
@@ -19,12 +22,22 @@
       </div>
       <div class="tools">
         <div class="glass moods" role="group" aria-label="Lighting">
-          <button aria-label="Morning Coffee" title="Morning Coffee"><i data-lucide="sunrise"></i><span>Morning Coffee</span></button>
-          <button aria-label="Golden Hour" title="Golden Hour" aria-pressed="true"><i data-lucide="sun"></i><span>Golden Hour</span></button>
-          <button aria-label="Vegas Night" title="Vegas Night"><i data-lucide="moon"></i><span>Vegas Night</span></button>
+          <button aria-label="Morning Coffee" title="Morning Coffee">
+            <i data-lucide="sunrise"></i><span>Morning Coffee</span>
+          </button>
+          <button aria-label="Golden Hour" title="Golden Hour" aria-pressed="true">
+            <i data-lucide="sun"></i><span>Golden Hour</span>
+          </button>
+          <button aria-label="Vegas Night" title="Vegas Night">
+            <i data-lucide="moon"></i><span>Vegas Night</span>
+          </button>
         </div>
-        <button class="glass round" id="full" aria-label="Enter fullscreen" title="Enter fullscreen"><i data-lucide="maximize"></i></button>
-        <button class="glass round" id="hide" aria-label="Hide interface" title="Hide interface (H)"><i data-lucide="eye-off"></i></button>
+        <button class="glass round" id="full" aria-label="Enter fullscreen" title="Enter fullscreen">
+          <i data-lucide="maximize"></i>
+        </button>
+        <button class="glass round" id="hide" aria-label="Hide interface" title="Hide interface (H)">
+          <i data-lucide="eye-off"></i>
+        </button>
       </div>
     </header>
     <main id="panel" aria-live="polite"></main>
@@ -34,7 +47,9 @@
         <button aria-label="Zoom out" title="Zoom out" id="out"><i data-lucide="minus"></i></button>
         <hr />
         <button aria-label="Reset view" title="Reset view" id="reset"><i data-lucide="scan"></i></button>
-        <button aria-label="Camera views" title="Camera views" aria-expanded="false" id="views"><i data-lucide="camera"></i></button>
+        <button aria-label="Camera views" title="Camera views" aria-expanded="false" id="views">
+          <i data-lucide="camera"></i>
+        </button>
       </div>
       <div class="glass" id="presets" hidden>
         <button>Overview</button>
@@ -51,19 +66,41 @@
       </nav>
       <div class="hint"><i data-lucide="mouse"></i> Drag to orbit</div>
     </footer>
-    <button class="glass round" id="restore" aria-label="Show interface" title="Show interface (H)" hidden><i data-lucide="eye"></i></button>
+    <button class="glass round" id="restore" aria-label="Show interface" title="Show interface (H)" hidden>
+      <i data-lucide="eye"></i>
+    </button>
     <dialog id="help">
-      <form method="dialog"><button class="round" aria-label="Close guide"><i data-lucide="x"></i></button></form>
+      <form method="dialog">
+        <button class="round" aria-label="Close guide"><i data-lucide="x"></i></button>
+      </form>
       <div class="eyebrow">World guide</div>
       <h2>Extra Player Community</h2>
-      <p>A standalone, for-profit AI community starting in Las Vegas. People and AI agents build real projects together. ExtraPlayer.ai is a separate intro app, only the front door to find a session and Jack In.</p>
+      <p>
+        A standalone, for-profit AI community starting in Las Vegas. People and AI agents build real projects
+        together. ExtraPlayer.ai is a separate intro app, only the front door to find a session and Jack In.
+      </p>
       <h3>Explore five stages</h3>
-      <p>Drag to orbit and pinch or scroll to zoom. Choose a stage below or use the arrow keys. Select a <b>+</b> story pin to visit a team. Use the sliders beside Play scenario to direct a tour. Press H to hide the interface and Esc to return.</p>
+      <p>
+        Drag to orbit and pinch or scroll to zoom. Choose a stage below or use the arrow keys. Select a
+        <b>+</b> story pin to visit a team. Use the sliders beside Play scenario to direct a tour. Press H to
+        hide the interface and Esc to return.
+      </p>
       <h3>Pick → Build → Show → Share → Repeat</h3>
-      <p>Propose a project and define “done.” Build with a guest mentor, give a short demo, then add lessons to the Library and reusable tools to the Arsenal. Start the next session with those contributions.</p>
+      <p>
+        Propose a project and define “done.” Build with a guest mentor, give a short demo, then add lessons to
+        the Library and reusable tools to the Arsenal. Start the next session with those contributions.
+      </p>
       <h3>The first 90 days</h3>
-      <p>First, agree on roles, a venue and onboarding. By day 60, run two sessions and invite one or two lecturers. By day 90, test paid offers, approach approved sponsors and review results.</p>
-      <p class="note">Growth stages inspired by <cite>Blitzscaling: The Lightning-Fast Path to Building Massively Valuable Companies</cite> (2018), Reid Hoffman and Chris Yeh. All scenarios and figures are illustrative. Roles and prices are undecided. No invitations, sponsor agreements or outreach are implied.</p>
+      <p>
+        First, agree on roles, a venue and onboarding. By day 60, run two sessions and invite one or two
+        lecturers. By day 90, test paid offers, approach approved sponsors and review results.
+      </p>
+      <p class="note">
+        Growth stages inspired by
+        <cite>Blitzscaling: The Lightning-Fast Path to Building Massively Valuable Companies</cite> (2018),
+        Reid Hoffman and Chris Yeh. All scenarios and figures are illustrative. Roles and prices are
+        undecided. No invitations, sponsor agreements or outreach are implied.
+      </p>
     </dialog>
     <script type="module" src="/src/main.js"></script>
   </body>
