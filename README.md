@@ -17,6 +17,8 @@ Teach people AI by building with it. Every meetup and every project should leave
 
 **ExtraPlayer.ai** is the front door. New members start there to learn what Extra Player Community is, see current projects and upcoming sessions, and Jack In for their first night.
 
+Extra Player Community is its own standalone project, separate from ExtraPlayer.ai. ExtraPlayer.ai is only used as the intro app and onboarding front door.
+
 ## Built for
 
 - **Funding**: a for-profit model with clear revenue tracks.
@@ -35,6 +37,7 @@ Teach people AI by building with it. Every meetup and every project should leave
 | `speakers/` | Guest lecturer brief and speaker planning |
 | `events/` | Las Vegas session run-of-show and meetup checklist |
 | `app/` | How ExtraPlayer.ai works as the intro app and onboarding hub |
+| `presentation/` | Slide-by-slide outline for the founders' meetup |
 | `library/` | **the Library**: shared guides, notes, and learning resources |
 | `arsenal/` | **the Arsenal**: shared prompts, workflows, and reusable tools |
 

@@ -25,6 +25,8 @@ Roles (for example: programs, partnerships and sponsorship, speakers, community 
 
 ExtraPlayer.ai is where new people meet Extra Player. It introduces the community, shows upcoming sessions and current projects, and gives new members a clear first step to Jack In.
 
+Extra Player Community is its own standalone project, separate from ExtraPlayer.ai. ExtraPlayer.ai is only used as the intro app and onboarding front door.
+
 ## 4. Project-based Vegas nights and the collaboration loop
 
 Each night centers on building, not just talking.
