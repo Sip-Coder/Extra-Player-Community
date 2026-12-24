@@ -1032,6 +1032,10 @@ dialog .note {
     padding: 19px;
   }
 }
+#mute[aria-pressed='true'] {
+  color: #ffcc73;
+  background: #f89c3230;
+}
 #pitch-toggle {
   height: 46px;
   padding: 0 16px;

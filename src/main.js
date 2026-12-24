@@ -32,10 +32,13 @@ import {
   Clapperboard,
   ArrowRight,
   Presentation,
+  Volume2,
+  VolumeX,
 } from 'lucide'
 import { scene } from './scene.js'
 import { stages } from './stages.js'
 import { slides } from './deck.js'
+import { createSoundtrack } from './soundtrack.js'
 
 const icons = {
   Coffee,
@@ -68,6 +71,8 @@ const icons = {
   Clapperboard,
   ArrowRight,
   Presentation,
+  Volume2,
+  VolumeX,
 }
 const $ = (selector) => document.querySelector(selector)
 const all = (selector) => [...document.querySelectorAll(selector)]
@@ -337,6 +342,21 @@ function presets(open) {
 }
 $('#hide').onclick = () => present(true)
 $('#restore').onclick = () => present(false)
+const soundtrack = createSoundtrack()
+function syncMute() {
+  const muted = soundtrack.muted
+  const btn = $('#mute')
+  btn.setAttribute('aria-pressed', String(muted))
+  btn.setAttribute('aria-label', muted ? 'Unmute coffee shop music' : 'Mute coffee shop music')
+  btn.title = muted ? 'Unmute coffee shop music' : 'Mute coffee shop music'
+  btn.innerHTML = icon(muted ? 'volume-x' : 'volume-2')
+  createIcons({ icons })
+}
+$('#mute').onclick = async () => {
+  await soundtrack.setMuted(!soundtrack.muted)
+  syncMute()
+}
+soundtrack.boot()
 $('#pitch-toggle').onclick = () => (pitching ? closePitch() : openPitch())
 $('#pitch-close').onclick = () => closePitch()
 $('#pitch-prev').onclick = () => showSlide(slide - 1)
