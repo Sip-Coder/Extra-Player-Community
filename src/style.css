@@ -23,6 +23,9 @@ body {
 .present :is(header, footer, main, aside, #pins) {
   display: none !important;
 }
+body.pitching #panel {
+  display: none !important;
+}
 #world,
 #sky,
 #pins,
@@ -1027,6 +1030,267 @@ dialog .note {
     max-height: calc(100dvh - 148px);
     width: 280px;
     padding: 19px;
+  }
+}
+#pitch-toggle {
+  height: 46px;
+  padding: 0 16px;
+  border-radius: 23px;
+  gap: 8px;
+  font-size: 13px;
+}
+#pitch-toggle[aria-pressed='true'] {
+  background: #f89c3230;
+  color: #ffcc73;
+}
+.pitch-open {
+  height: 50px;
+  border-radius: 15px;
+  padding: 0 16px;
+  border: 1px solid #ffbf5573;
+  background: #ffbf5518;
+  color: #ffd789;
+  font-weight: 740;
+  white-space: nowrap;
+}
+.pitch-open svg {
+  width: 17px;
+  height: 17px;
+}
+#pitch {
+  position: fixed;
+  left: var(--edge);
+  top: calc(var(--top) + 78px);
+  bottom: 156px;
+  width: min(540px, 44vw);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  border: var(--stroke);
+  border-radius: 24px;
+  background: #211b29f2;
+  backdrop-filter: blur(22px);
+  box-shadow:
+    0 6px 28px #160d191a,
+    inset 0 1px #ffffff07;
+  overflow: hidden;
+  user-select: text;
+}
+.pitch-bar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 18px 8px 22px;
+}
+.pitch-bar h2 {
+  margin: 10px 44px 0 0;
+  font-size: clamp(22px, 2vw, 30px);
+}
+#pitch-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+}
+.pitch-body {
+  flex: 1;
+  overflow: auto;
+  padding: 4px 22px 12px;
+  scrollbar-width: thin;
+}
+.pitch-body p,
+.pitch-body li {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #f2eaf0de;
+}
+.pitch-body ul,
+.pitch-body ol {
+  margin: 12px 0 0;
+  padding-left: 1.15em;
+}
+.pitch-body li + li {
+  margin-top: 8px;
+}
+.pitch-body h3 {
+  margin: 18px 0 0;
+  font-size: 14px;
+}
+.deck-lead {
+  margin-top: 8px;
+  font-size: 18px !important;
+  color: #fff7ef !important;
+  font-weight: 650;
+}
+.cite,
+.draft {
+  margin-top: 12px;
+  font-size: 12.5px !important;
+  color: #c5bac8 !important;
+}
+.draft {
+  color: #ffd789 !important;
+}
+.table-wrap {
+  margin-top: 12px;
+  overflow: auto;
+  border: var(--stroke);
+  border-radius: 14px;
+  max-height: 340px;
+}
+.research-cards {
+  display: none;
+}
+.research-cards article {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border: var(--stroke);
+  border-radius: 12px;
+  background: #ffffff08;
+}
+.research-cards strong,
+.research-cards a {
+  display: inline-block;
+  font-weight: 740;
+}
+.research-cards p {
+  margin-top: 4px !important;
+  font-size: 13px !important;
+}
+#pitch table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+#pitch th,
+#pitch td {
+  text-align: left;
+  padding: 8px 9px;
+  border-bottom: var(--stroke);
+  vertical-align: top;
+}
+#pitch th {
+  color: var(--gold);
+  font-weight: 740;
+  position: sticky;
+  top: 0;
+  background: #2a2333;
+}
+#pitch a {
+  color: #ffd789;
+  text-underline-offset: 2px;
+}
+#pitch-notes {
+  margin: 0;
+  padding: 8px 22px 4px;
+  border-top: var(--stroke);
+}
+#pitch-notes p {
+  margin-top: 8px;
+  font-size: 13.5px;
+  max-height: 12vh;
+  overflow: auto;
+}
+.pitch-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px 14px;
+}
+.pitch-nav button {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+#pitch-indicator {
+  min-width: 52px;
+  font-weight: 740;
+  color: var(--gold);
+  font-size: 13px;
+}
+.pitch-jump {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #c5bac8;
+}
+.pitch-jump select {
+  margin: 0;
+  flex: 1;
+}
+.tight li + li {
+  margin-top: 6px;
+}
+.decisions {
+  margin-top: 10px;
+}
+@media (hover: hover) {
+  .pitch-open:hover,
+  #pitch-toggle:hover {
+    color: #ffe7b0;
+    transform: translateY(-1px);
+  }
+  .pitch-nav button:not(:disabled):hover {
+    background-color: #fff2;
+  }
+}
+@media (max-width: 759px), (max-aspect-ratio: 11/10) {
+  #pitch-toggle span {
+    display: none;
+  }
+  #pitch-toggle {
+    width: 39px;
+    height: 39px;
+    padding: 0;
+    border-radius: 50%;
+  }
+  .pitch-open {
+    height: 45px;
+    padding: 0 14px;
+    font-size: 13px;
+  }
+  #pitch {
+    left: 12px;
+    right: 12px;
+    width: auto;
+    top: auto;
+    bottom: calc(99px + env(safe-area-inset-bottom));
+    max-height: 46dvh;
+  }
+  .desktop-table {
+    display: none;
+  }
+  .research-cards {
+    display: block;
+  }
+  .pitch-bar {
+    padding: 14px 14px 6px 16px;
+  }
+  .pitch-bar h2 {
+    font-size: 20px;
+  }
+  .pitch-body {
+    padding: 2px 16px 8px;
+  }
+  .table-wrap {
+    max-height: none;
+  }
+  #pitch-notes {
+    padding: 6px 16px 2px;
+  }
+  .pitch-nav {
+    padding: 8px 10px 12px;
+  }
+}
+@media (max-height: 560px) and (min-aspect-ratio: 11/10) {
+  #pitch {
+    top: 58px;
+    bottom: 78px;
+    width: min(420px, 52vw);
   }
 }
 .reading :is(.camera, .hint, #world) {

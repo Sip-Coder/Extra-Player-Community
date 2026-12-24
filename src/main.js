@@ -31,9 +31,11 @@ import {
   Shuffle,
   Clapperboard,
   ArrowRight,
+  Presentation,
 } from 'lucide'
 import { scene } from './scene.js'
 import { stages } from './stages.js'
+import { slides } from './deck.js'
 
 const icons = {
   Coffee,
@@ -65,6 +67,7 @@ const icons = {
   Shuffle,
   Clapperboard,
   ArrowRight,
+  Presentation,
 }
 const $ = (selector) => document.querySelector(selector)
 const all = (selector) => [...document.querySelectorAll(selector)]
@@ -77,6 +80,8 @@ let index = 0,
   step = 0,
   story = -1,
   playing = false,
+  pitching = false,
+  slide = 0,
   timer
 const stage = () => stages[index]
 const tour = () => stage().scenarios[scenario]
@@ -95,9 +100,8 @@ $('#stages').innerHTML = stages
   .map((s, i) => `<button data-stage="${i}"><span>${icon(s.icon)}</span>${s.name}</button>`)
   .join('')
 all('[data-stage]').forEach((button, i) => (button.onclick = () => select(i)))
-function select(next, directing = false) {
+function mountStage(next) {
   stop()
-  mode = directing ? 'director' : 'overview'
   story = -1
   scenario = 0
   index = (next + stages.length) % stages.length
@@ -114,6 +118,12 @@ function select(next, directing = false) {
   })
   $('#pins').replaceChildren(...pins)
   world.change(index, pins)
+  syncPitchToggle()
+}
+function select(next, directing = false) {
+  if (pitching) closePitch(false)
+  mode = directing ? 'director' : 'overview'
+  mountStage(next)
   render()
 }
 function stop() {
@@ -127,6 +137,10 @@ function pause() {
   }
 }
 function overview() {
+  if (pitching) {
+    applyCue(slides[slide].cue)
+    return
+  }
   stop()
   mode = 'overview'
   story = -1
@@ -134,6 +148,7 @@ function overview() {
   render()
 }
 function visit(i) {
+  if (pitching) closePitch(false)
   stop()
   mode = 'story'
   story = i % stage().stories.length
@@ -179,7 +194,11 @@ function render() {
   const s = stage()
   const label = `<div class="eyebrow">Stage ${number(index)} <span></span> ${s.scale}</div>`
   const close = '<button id="close" class="round" aria-label="Close panel">' + icon('x') + '</button>'
-  const controls = `<div class="actions"><button class="primary" id="play">${icon('play')}Play scenario</button>
+  const pitchBtn =
+    index === 0
+      ? `<button class="pitch-open" id="pitch-open">${icon('presentation')}Pitch Deck</button>`
+      : ''
+  const controls = `<div class="actions">${pitchBtn}<button class="primary" id="play">${icon('play')}Play scenario</button>
     <button class="glass" id="director" aria-label="Scenario director" title="Scenario director">${icon('sliders-horizontal')}</button></div>`
   panel.className = mode
   if (mode === 'overview') {
@@ -233,12 +252,80 @@ function render() {
   if ($('#close')) $('#close').onclick = overview
   if ($('#play')) $('#play').onclick = () => play()
   if ($('#director')) $('#director').onclick = direct
+  if ($('#pitch-open')) $('#pitch-open').onclick = () => openPitch()
   all('.pin').forEach((pin, i) => pin.classList.toggle('active', story === i))
   createIcons({ icons })
   if (focused) (document.getElementById(focused) || $('#close') || $('#play'))?.focus({ preventScroll: true })
   panel.scrollTop = 0
 }
 
+function syncPitchToggle() {
+  const btn = $('#pitch-toggle')
+  btn.hidden = index !== 0 && !pitching
+  btn.setAttribute('aria-pressed', String(pitching))
+  btn.setAttribute('aria-label', pitching ? "Close founders' pitch deck" : "Open founders' pitch deck")
+  const label = btn.querySelector('span')
+  if (label) label.textContent = pitching ? 'Close deck' : 'Pitch Deck'
+}
+function applyCue(cue) {
+  if (cue.stage !== index) mountStage(cue.stage)
+  if (cue.story >= 0) {
+    story = cue.story
+    world.story(story)
+  } else {
+    story = -1
+    world.story(-1)
+    if (typeof cue.view === 'number') world.fly(cue.view)
+  }
+  all('.pin').forEach((pin, i) => pin.classList.toggle('active', story === i))
+  createIcons({ icons })
+}
+function showSlide(next) {
+  slide = Math.max(0, Math.min(slides.length - 1, next))
+  const current = slides[slide]
+  const notesOpen = $('#pitch-notes').open
+  $('#pitch-kicker').textContent = current.kicker
+  $('#pitch-title').textContent = current.title
+  $('#pitch-body').innerHTML = current.html
+  $('#pitch-notes-text').textContent = current.notes
+  $('#pitch-notes').open = notesOpen
+  $('#pitch-indicator').textContent = `${slide + 1} / ${slides.length}`
+  $('#pitch-jump').value = String(slide)
+  $('#pitch-prev').disabled = slide === 0
+  $('#pitch-next').disabled = slide === slides.length - 1
+  $('#pitch-body').scrollTop = 0
+  applyCue(current.cue)
+}
+function openPitch() {
+  stop()
+  playing = false
+  pitching = true
+  document.body.classList.add('pitching')
+  $('#pitch').hidden = false
+  world.deck(true)
+  if (index !== 0) mountStage(0)
+  mode = 'overview'
+  showSlide(0)
+  syncPitchToggle()
+  createIcons({ icons })
+}
+function closePitch(restore = true) {
+  if (!pitching) return
+  pitching = false
+  document.body.classList.remove('pitching')
+  $('#pitch').hidden = true
+  world.deck(false)
+  syncPitchToggle()
+  if (restore) {
+    mode = 'overview'
+    if (index !== 0) mountStage(0)
+    else {
+      story = -1
+      world.story(-1)
+    }
+    render()
+  }
+}
 function present(value) {
   document.body.classList.toggle('present', value)
   $('#restore').hidden = !value
@@ -250,6 +337,14 @@ function presets(open) {
 }
 $('#hide').onclick = () => present(true)
 $('#restore').onclick = () => present(false)
+$('#pitch-toggle').onclick = () => (pitching ? closePitch() : openPitch())
+$('#pitch-close').onclick = () => closePitch()
+$('#pitch-prev').onclick = () => showSlide(slide - 1)
+$('#pitch-next').onclick = () => showSlide(slide + 1)
+$('#pitch-jump').innerHTML = slides
+  .map((item, i) => `<option value="${i}">${i + 1} · ${item.title}</option>`)
+  .join('')
+$('#pitch-jump').onchange = (e) => showSlide(Number(e.target.value))
 $('#guide').onclick = () => {
   pause()
   help.showModal()
@@ -270,7 +365,7 @@ $('#views').onclick = () => presets($('#presets').hidden)
 all('#presets button').forEach(
   (b, i) =>
     (b.onclick = () => {
-      overview()
+      if (!pitching) overview()
       world.fly(i)
       presets(false)
     }),
@@ -304,6 +399,17 @@ document.addEventListener('visibilitychange', () => {
 })
 document.addEventListener('keydown', (e) => {
   if (help.open || e.target.matches('select') || e.ctrlKey || e.altKey || e.metaKey) return
+  if (pitching) {
+    if (e.key === 'ArrowLeft') showSlide(slide - 1)
+    if (e.key === 'ArrowRight') showSlide(slide + 1)
+    if (e.key.toLowerCase() === 'h') present($('#restore').hidden)
+    if (e.key === 'Escape') {
+      if (!$('#restore').hidden) present(false)
+      else if (!$('#presets').hidden) presets(false)
+      else closePitch()
+    }
+    return
+  }
   if (e.key === 'ArrowLeft') select(index - 1)
   if (e.key === 'ArrowRight') select(index + 1)
   if (e.key.toLowerCase() === 'h') present($('#restore').hidden)
