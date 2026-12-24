@@ -27,9 +27,11 @@ Thanks for making time tonight. The goal of this walkthrough is simple: get all 
 - Beginners and builders alike want hands-on practice with real people close to home.
 - Las Vegas has local businesses, venues, and talent ready for practical AI skills—not hype.
 - Starting small in person creates trust, accountability, and momentum you can't get in a chat thread.
+- **What Las Vegas already has (Meetup.com, Dec 2026):** most local AI groups are talks, demos, or networking, and all of the ones we reviewed are free. Las Vegas AI Meetup (494 members) runs a monthly presentation plus discussion, with 3–10 RSVPs per 2026 event.
+- **Hands-on is starting to appear:** Sin City Tech's free Google workshop (Dec 19, 2026) and TensorWave's hands-on GPU night show demand for building, but they are vendor- or company-run.
 
 **Speaker notes:**  
-Everyone is seeing AI move fast, and most people are stuck watching videos alone or sitting through talks where nothing gets built. In Las Vegas, there is real appetite from local professionals, founders, and small businesses to actually use AI on real work. If we create a welcoming, hands-on room where people build together every session, we solve a real gap locally.
+Everyone is seeing AI move fast, and most people are stuck watching videos alone or sitting through talks where nothing gets built. In Las Vegas, there is real appetite from local professionals, founders, and small businesses to actually use AI on real work. We checked Meetup.com: Las Vegas has plenty of AI groups, but most are built around a talk, a demo, or networking, and big member lists don't mean big rooms. Las Vegas AI Meetup lists 494 members, yet its 2026 events show 3 to 10 RSVPs. A few groups are starting hands-on workshops, so we win by doing it every session and leaving people with something they built. Sources are in research/las-vegas-market-and-meetup.md.
 
 ---
 
@@ -41,9 +43,10 @@ Everyone is seeing AI move fast, and most people are stuck watching videos alone
 - **Project-based by default:** Every session ends with something shipped or demoed—no pure talk nights.
 - **For-profit, done fairly:** Revenue funds better venues, tools, and growth so the community doesn't burn out.
 - **Standalone venture:** Extra Player Community is its own independent project owned and run by the founding team.
+- **How we differ from local Meetup groups:** every session ends with team demos of what shipped; recaps go into **the Library** and reusable tools into **the Arsenal**; four founders share the work instead of one organizer or one company sponsor.
 
 **Speaker notes:**  
-This is our core identity in four lines. We are project-based, so every night produces something tangible. We are for-profit on purpose—not to gatekeep, but so the community can pay for venues, attract strong partners, and stay sustainable long term. And we're building Extra Player Community as its own standalone project from day one.
+This is our core identity in four lines. We are project-based, so every night produces something tangible. We are for-profit on purpose—not to gatekeep, but so the community can pay for venues, attract strong partners, and stay sustainable long term. And we're building Extra Player Community as its own standalone project from day one. Compared with local Meetup groups, our edge is consistency: building every session, takeaways that compound in the Library and the Arsenal, and a funding model that doesn't depend on one organizer or one company.
 
 ---
 
@@ -98,6 +101,9 @@ Most meetups reset to zero every month. Ours compounds. After each session, the 
 **Headline:** Stay lean on Day 1, monetize with proof, layer four tracks
 
 - **Lean Vegas unit economics:** Start with near-zero fixed overhead—trade visibility for a **Venue Partner** space first so small revenue covers hard session costs.
+- **Las Vegas room benchmarks:** public rates run from $30/hr for library conference rooms to $99/hr for a coworking classroom (up to 50) and $199/hr for coworking event space; StartUpNV's small room is $80/hr after 5pm. A paid 2-hour room is roughly $60–$400.
+- **What people pay for AI communities:** paid online AI communities on Skool have a median price of $67/month (range $9–$349); AI Builder Club lists $37/month. Local Meetup AI groups are free, so we start free or low-cost and test paid offers after Sessions 1–2.
+- **Sponsor benchmark:** local meetup sponsorships run about $500–$5,000 each (developer-event benchmark), and some tool companies sponsor food in kind.
 - **Track A — Members (Days 61–90):** Free or low-cost intro sessions to validate demand, then monthly memberships, session passes, and focused paid workshops.
 - **Track B — Sponsors (Phased):** Venue Partner first (Days 1–30); Community & Session Sponsors after Session 1–2 recap proof; Founding Partners in Q2+.
 - **Tracks C & D — Projects & Grants (Q2+):** Paid AI pilot builds for Las Vegas SMBs and local workforce/education grants once the builder base is proven.
@@ -105,7 +111,7 @@ Most meetups reset to zero every month. Ours compounds. After each session, the 
 *All pricing and sponsor tiers are drafts—zero outreach goes out until all founders agree.*
 
 **Speaker notes:**  
-We don't need all four tracks on night one. In Las Vegas, the fastest way to stay sustainable is keeping fixed overhead near zero by landing a Venue Partner first, proving the two-hour build format in Sessions 1 and 2, and using real attendance and demo recaps to turn on paid passes, workshops, and sponsors in Days 61–90. Local business pilots and grants layer in once we have a proven room.
+We don't need all four tracks on night one. In Las Vegas, the fastest way to stay sustainable is keeping fixed overhead near zero by landing a Venue Partner first, proving the two-hour build format in Sessions 1 and 2, and using real attendance and demo recaps to turn on paid passes, workshops, and sponsors in Days 61–90. Local business pilots and grants layer in once we have a proven room. For context, public Las Vegas room rates run from about $30 an hour at library conference rooms to $199 an hour at coworking event spaces, which is why a Venue Partner matters on Day 1. Paid online AI communities charge a median of about $67 a month, which shows people pay for structured AI learning, but our local Meetup competitors are free, so we earn the right to charge by proving the format first.
 
 ---
 
@@ -180,6 +186,8 @@ This is the working slide. If we leave tonight with clear answers to these five 
 - Assign one owner and target date to each Day 1–30 action item.
 - Confirm the ExtraPlayer.ai intro page checklist before Session #1 invites go out.
 - **Next founders' meetup:** Set the date and time before we wrap.
+
+**Research behind this deck:** [research/las-vegas-market-and-meetup.md](../research/las-vegas-market-and-meetup.md) has the Meetup.com comparison, venue candidates, and pricing benchmarks with sources.
 
 **Speaker notes:**  
 Let's lock owners and dates for each action item right now, put our next founders' check-in on the calendar, and capture tonight's decisions in the repo so everyone has the same record.
