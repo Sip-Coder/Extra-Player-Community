@@ -1,72 +1,77 @@
-# Extra Player Community: Simple Plan
+# Extra Player Community: Operating Plan
 
-## 1. What it is and the for-profit model
+> **Draft for founders' alignment.** Ruben, Alex, Carter, and Jonathan must agree on roles, pricing, venue, dates, and outreach before anything goes out publicly.
 
-Extra Player Community is a for-profit, project-based local AI community in Las Vegas. Members learn AI by building real projects together.
+## 1. What it is and the Las Vegas for-profit model
 
-**How it makes money:**
-- Paid memberships or session passes (pricing to be decided by the founders).
-- Paid workshops and project cohorts.
-- Sponsorships from local businesses, venues, and AI tool companies.
-- Project work with local businesses that want AI help.
+**Extra Player Community** is a standalone, for-profit, project-based local AI community in Las Vegas. Members learn AI by showing up, teaming up, and shipping real projects together.
+
+**Why for-profit (and why Las Vegas):**
+- **Sustainability over burnout:** Volunteer-only meetups stall when organizers run out of time or money. Revenue funds reliable venues, better tools, and steady growth.
+- **Local demand for practical skills:** Las Vegas has founders, operators, hospitality and events teams, creatives, and small businesses who want hands-on AI workflows—not another hype panel.
+- **Lean unit economics from day one:** Start with near-zero fixed overhead by trading visibility for a Venue Partner space, running repo-first operations, and keeping Night 1 simple. Even a small paid workshop or single sponsor covers hard session costs (food, signage, tool credits).
+
+**Phased revenue sequence (start simple, layer with proof):**
+
+| Phase | Timing | Primary Revenue Focus | Goal |
+| --- | --- | --- | --- |
+| **Phase 1: Validate** | Days 1–60 (Sessions 1–2) | Venue Partner (in-kind space) + free or low-cost intro pass | Fill the room, prove the 2-hour build format, collect recap proof |
+| **Phase 2: Monetize** | Days 61–90 | Paid monthly membership or session passes + 1 paid hands-on workshop + first Community/Session Sponsors | Cover operating costs and validate willingness to pay |
+| **Phase 3: Expand** | Quarter 2+ | Founding Partners + scoped paid AI pilot builds for local businesses + local workforce/education grants | Build recurring revenue and deeper Las Vegas partnerships |
 
 ## 2. Founding team
 
-| Founder | Role |
-| --- | --- |
-| Ruben | To be agreed |
-| Alex | To be agreed |
-| Carter | To be agreed |
-| Jonathan | To be agreed |
+| Founder | Focus Lane | Status |
+| --- | --- | --- |
+| Ruben | To be agreed | Open |
+| Alex | To be agreed | Open |
+| Carter | To be agreed | Open |
+| Jonathan | To be agreed | Open |
 
-Roles (for example: programs, partnerships and sponsorship, speakers, community and app) get assigned at the first founders' meeting. See `docs/founding-charter.md`.
+**Four core lanes to divide at the founders' meetup:**
+1. **Programs & Sessions:** Run-of-show, Night 1 project scope, and build-time facilitation.
+2. **Partnerships & Sponsorship:** Venue Partner search, sponsor tiers, and local business relationships.
+3. **Guest Lecturers & Community:** Speaker outreach (once approved), member welcome, and retention.
+4. **Intro App & Knowledge:** ExtraPlayer.ai onboarding flow, **the Library**, and **the Arsenal**.
+
+Governance and voting thresholds live in `docs/founding-charter.md`.
 
 ## 3. ExtraPlayer.ai as the intro app
 
-ExtraPlayer.ai is where new people meet Extra Player. It introduces the community, shows upcoming sessions and current projects, and gives new members a clear first step to Jack In.
+**ExtraPlayer.ai** is the onboarding front door where new members first meet Extra Player Community. It explains what the community is, lists upcoming Las Vegas sessions and active projects, gives newcomers one clear **Jack In** step to RSVP, and points members to **the Library** and **the Arsenal**.
 
-Extra Player Community is its own standalone project, separate from ExtraPlayer.ai. ExtraPlayer.ai is only used as the intro app and onboarding front door.
+**Scope boundary:** Extra Player Community is its own standalone project, separate from ExtraPlayer.ai. ExtraPlayer.ai is used strictly as the intro app and onboarding front door.
 
 ## 4. Project-based Vegas nights and the collaboration loop
 
-Each night centers on building, not just talking.
+Every two-hour session centers on building, not passive lectures:
 
-1. **Pick**: members choose or propose a small project.
-2. **Build**: teams work on it during the session, with founders and guest lecturers helping.
-3. **Show**: teams demo what they made at the end.
-4. **Share**: lessons go into the Library; reusable prompts and workflows go into the Arsenal.
-5. **Repeat**: the next night starts from what was shared.
+1. **Pick:** Members choose or propose a scoped project for the night.
+2. **Build:** Small teams build for ~60 minutes while founders and guest lecturers circulate.
+3. **Show:** Teams give 2–3 minute live demos of what actually shipped.
+4. **Share:** Session notes and lessons go into **the Library**; reusable prompts, templates, and workflows go into **the Arsenal**.
+5. **Repeat:** Each session compounds on what the room built last time.
 
 ## 5. Funding and sponsorship tracks
 
-- **Track A: Members.** Memberships, passes, and paid workshops.
-- **Track B: Sponsors.** Venue hosts, local business sponsors, and AI tool partners. See `sponsorship/sponsor-tiers.md`.
-- **Track C: Projects.** Paid AI projects or pilots for local businesses, run with members.
-- **Track D: Grants and programs.** Research local and industry programs that fund AI education and small business support.
+- **Track A — Members:** Paid session passes, monthly memberships, and focused paid workshops or cohorts (turned on after validating Sessions 1–2).
+- **Track B — Sponsors:** Venue Partners (priority #1 for launch), Community Sponsors, Session Sponsors, and Founding Partners. See `sponsorship/sponsor-tiers.md`.
+- **Track C — Local Business Projects:** Scoped, paid AI pilots or workflow builds for Las Vegas small businesses, delivered with community builders once the core group is proven.
+- **Track D — Grants & Programs:** Local workforce, education, and small-business AI programs that align with hands-on training.
 
-All sponsor material is a draft. Nobody is contacted without the founders agreeing.
+*All pricing, tiers, and partner lists are drafts. No outreach goes out until the founders agree on the message and sender.*
 
 ## 6. Guest lecturers and workshops
 
-- Invite practitioners from AI, business, design, education, and local industry.
-- Each guest gives a short talk or hands-on demo, then helps teams during build time.
-- Use `speakers/guest-lecturer-brief.md` to invite guests.
+- **Who we invite:** Practitioners who actually build with AI across local business, tech, design, operations, and Vegas industries—not keynote salespeople.
+- **The pitch:** Low-prep 20–25 minute live demo of a real workflow, followed by 60 minutes helping teams apply it during build time.
+- **What they get:** An engaged room of builders, local founder and partner connections, and permanent credit in **the Library**.
+- Use `speakers/guest-lecturer-brief.md` once the founders approve who to invite and who sends the invite.
 
-## 7. Simple 30/60/90-day rollout
+## 7. 30 / 60 / 90-day rollout
 
-**Days 1–30: Set up**
-- Agree on founder roles and decision rules.
-- Finalize the plan and pick a first venue.
-- Set up ExtraPlayer.ai as the intro page.
-- Draft a list of possible sponsors and guest lecturers.
-
-**Days 31–60: First sessions**
-- Hold the first 2 Las Vegas sessions with one small project each.
-- Invite 1–2 guest lecturers.
-- Start the Library and the Arsenal with notes and tools from the sessions.
-
-**Days 61–90: Grow and fund**
-- Hold sessions on a regular schedule.
-- Test a paid membership or workshop.
-- Approach agreed sponsors with the draft tiers.
-- Review results with the founders and plan the next quarter.
+| Window | Core Milestones | Suggested Lane(s) | Exit Gate ("Done Looks Like") |
+| --- | --- | --- | --- |
+| **Days 1–30: Set Up** | Lock founder roles, voting rules, and spending cap; confirm first Venue Partner and 2 session dates; launch ExtraPlayer.ai intro/RSVP page; scope Night 1 project; approve initial guest & sponsor shortlist. | All four founders | Roles recorded in `docs/`; venue + 2 dates booked; ExtraPlayer.ai live to Jack In; Night 1 project ready. |
+| **Days 31–60: First Sessions** | Run Las Vegas Sessions #1 and #2 (2-hour build format); host 1–2 guest lecturers; publish first recaps and guides in **the Library** and first prompts/workflows in **the Arsenal**; capture attendance & project metrics. | Programs, Speakers, Intro App & Knowledge | 2 completed sessions with live demos; first Library & Arsenal entries live; honest recap deck ready for sponsors. |
+| **Days 61–90: Grow & Fund** | Lock a steady recurring schedule; launch first paid offer (membership, pass, or focused workshop); pitch approved sponsors using real Session 1–2 proof; run 90-day founder review and set Q2 targets. | Partnerships, Programs, All four founders | Recurring cadence set; first member revenue collected; first sponsor conversations underway; Q2 plan agreed. |

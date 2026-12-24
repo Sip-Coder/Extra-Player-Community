@@ -1,38 +1,39 @@
 # Guest Lecturer Brief
 
-**Extra Player Community: Las Vegas**
+**Extra Player Community — Las Vegas**
+
+> **Draft template.** Do not send until the founders approve the guest shortlist, date, and who sends the invitation.
 
 ## Who we are
 
-Extra Player Community is a for-profit, project-based local AI community in Las Vegas. Members learn AI by building real projects together. New members start at ExtraPlayer.ai.
+**Extra Player Community** is a standalone, for-profit, project-based local AI community in Las Vegas. Members learn AI by building real projects together in person. Newcomers **Jack In** through our intro app at **ExtraPlayer.ai**, and every session adds practical lessons to **the Library** and reusable tools to **the Arsenal**.
 
-## What we're asking
+## Why say yes (the 30-second pitch)
 
-Join one of our sessions as a guest lecturer. Share what you know, show something you've built, and help members as they build.
+- **Low prep, no keynote polish needed:** Show a real workflow, tool, or project you actually use—live demos beat slide decks.
+- **A room that actually builds:** You're not talking to people scrolling on their phones. Right after your demo, teams spend an hour building with what you showed.
+- **Real local value:** Meet Las Vegas builders, founders, and local partners, and get permanent credit in our session recap and **the Library**.
 
-## Session format (about 2 hours)
+## Session format (2 hours total)
 
-| Time | Part |
-| --- | --- |
-| 15 min | Welcome and intros |
-| 20–30 min | **Your talk or demo** |
-| 60 min | Build time: you help teams on their projects |
-| 15 min | Team demos and wrap-up |
+| Time | Block | Your Role |
+| --- | --- | --- |
+| 0:00–0:15 | Welcome & Jack In | Quick intro from the founders |
+| 0:15–0:40 | **Your practical demo / talk (20–25 min)** | Walk through one real workflow, project, or technique |
+| 0:40–1:40 | **Hands-on build time (~60 min)** | Circulate, answer questions, and help small teams get unstuck |
+| 1:40–1:55 | Team demos | Watch what teams built and share quick feedback |
+| 1:55–2:00 | Wrap & next session | Group thank-you and recap |
 
-## Good topics
+## Topics that land best
 
-- A practical AI workflow you use.
-- A project you built with AI and what you learned.
-- How AI is changing your field.
+- A practical AI workflow you use every week in your own work.
+- A small app, agent, or automation you built—including what broke and how you fixed it.
+- How AI is changing real operations in a Las Vegas industry (hospitality, events, real estate, local services, media, design, or SMBs).
 
-## What you get
-
-- A room of curious, hands-on learners.
-- A chance to meet founders, members, and local partners.
-- Credit in our session recap and in the Library.
+*Note: We keep sessions practitioner-led and hands-on—no pure sales pitches.*
 
 ## Logistics
 
-- **Date and venue:** to be confirmed.
-- **Format:** in person in Las Vegas; slides or a live demo are both welcome.
-- **Questions:** reach out to the founder who invited you.
+- **Date and venue:** Las Vegas (in person; exact date and venue confirmed with you before announcing).
+- **Setup:** Screen/HDMI and Wi-Fi provided; live demo, screen share, or light slides all work.
+- **Contact:** Reply to the founder who invited you.

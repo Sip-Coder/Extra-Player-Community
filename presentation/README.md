@@ -93,46 +93,48 @@ Most meetups reset to zero every month. Ours compounds. After each session, the 
 
 ---
 
-## Slide 7: Funding & Sponsorship Model
+## Slide 7: Las Vegas For-Profit Model & Funding Tracks
 
-**Headline:** Four revenue tracks—start simple, layer as we grow
+**Headline:** Stay lean on Day 1, monetize with proof, layer four tracks
 
-- **Track A — Members:** Paid memberships, session passes, and focused paid workshops or cohorts.
-- **Track B — Sponsors:** Venue Partners (host space), Community Sponsors, Session Sponsors, and Founding Partners.
-- **Track C — Local Business Projects:** Paid AI pilots and practical builds for Las Vegas businesses, run with members.
-- **Track D — Grants & Programs:** Local workforce, education, and small-business AI programs.
+- **Lean Vegas unit economics:** Start with near-zero fixed overhead—trade visibility for a **Venue Partner** space first so small revenue covers hard session costs.
+- **Track A — Members (Days 61–90):** Free or low-cost intro sessions to validate demand, then monthly memberships, session passes, and focused paid workshops.
+- **Track B — Sponsors (Phased):** Venue Partner first (Days 1–30); Community & Session Sponsors after Session 1–2 recap proof; Founding Partners in Q2+.
+- **Tracks C & D — Projects & Grants (Q2+):** Paid AI pilot builds for Las Vegas SMBs and local workforce/education grants once the builder base is proven.
 
-*All pricing and sponsor tiers are drafts—no outreach happens until all founders agree.*
+*All pricing and sponsor tiers are drafts—zero outreach goes out until all founders agree.*
 
 **Speaker notes:**  
-We don't need all four tracks on day one, and we shouldn't overcomplicate launch. In the first 90 days, the easiest wins are a Venue Partner so space costs stay low, testing a simple paid pass or workshop, and building a clean sponsor deck we agree on before contacting anyone. Local business projects and grants layer in once we have proof from our first sessions.
+We don't need all four tracks on night one. In Las Vegas, the fastest way to stay sustainable is keeping fixed overhead near zero by landing a Venue Partner first, proving the two-hour build format in Sessions 1 and 2, and using real attendance and demo recaps to turn on paid passes, workshops, and sponsors in Days 61–90. Local business pilots and grants layer in once we have a proven room.
 
 ---
 
 ## Slide 8: Guest Lecturers & Local Partners
 
-**Headline:** Practitioners who teach—and stay to build
+**Headline:** Low-prep, practitioner-led—teach 25 minutes, build 60
 
-- **Who we invite:** Builders and operators across AI, local business, design, education, and Vegas industries.
-- **The ask:** A 20–30 minute practical talk or live demo, then 60 minutes helping teams during build time.
-- **What guests get:** A room of hands-on learners, connections with founders and local partners, and credit in **the Library**.
-- **Partner rule:** Zero cold outreach goes out under Extra Player Community until the four of us approve the list and message.
+- **Who we invite:** Real builders and operators across AI, design, education, and Vegas industries (hospitality, events, SMBs)—never sales-pitch keynotes.
+- **Why guests say yes:** Low prep (demo a workflow you already use), an engaged room that builds immediately, local connections, and credit in **the Library**.
+- **The ask:** 20–25 minute live walkthrough, then ~60 minutes circulating to help teams ship during build time.
+- **Partner rule:** No venue, guest, or sponsor is contacted under Extra Player Community until the four of us approve the list, message, and sender.
 
 **Speaker notes:**  
-We want practitioners, not sales pitches. The guest lecturer brief makes the ask easy to say yes to: show a real workflow or project you built, then walk the room and help people apply it. It's low-prep for them, high-value for members, and builds our local network fast.
+Busy practitioners say yes when the ask is concrete and low-prep. Our guest lecturer brief makes it easy: don't build a polished keynote—just show a real workflow you use, then walk the room for an hour helping teams apply it. They get real local connections and credit in the Library, and members get hands-on help instead of a sales pitch.
 
 ---
 
 ## Slide 9: 30 / 60 / 90-Day Rollout
 
-**Headline:** Launch lean in 30 days, prove it in 60, monetize in 90
+**Headline:** Clear milestones and exit gates every 30 days
 
-- **Days 1–30 (Set Up):** Lock founder roles and decision rules, pick our first venue and dates, wire ExtraPlayer.ai as the intro page, and agree on initial sponsor and guest lists.
-- **Days 31–60 (First Sessions):** Run our first 2 Las Vegas sessions with one clear project each, host 1–2 guest lecturers, and seed **the Library** and **the Arsenal**.
-- **Days 61–90 (Grow & Fund):** Move to a steady schedule, test our first paid offer (membership or workshop), approach approved sponsors with finalized tiers, and run a 90-day founder review.
+| Window | Focus | Exit Gate ("Done Looks Like") |
+| --- | --- | --- |
+| **Days 1–30: Set Up** | Lock roles & rules, confirm Venue Partner + 2 dates, wire **ExtraPlayer.ai** intro/RSVP page, scope Night 1 project, approve shortlists | Roles in `docs/`, venue + 2 dates booked, intro page live to Jack In, Night 1 scoped |
+| **Days 31–60: First Sessions** | Run Las Vegas Sessions #1 & #2, host 1–2 guest lecturers, seed **the Library** and **the Arsenal**, capture real metrics | 2 sessions shipped with live demos, first Library & Arsenal entries live, sponsor recap ready |
+| **Days 61–90: Grow & Fund** | Set recurring cadence, test first paid offer (membership/pass/workshop), pitch approved sponsors with Session 1–2 proof, 90-day review | Steady schedule running, first member revenue collected, sponsor pitches active, Q2 plan agreed |
 
 **Speaker notes:**  
-This rollout keeps us out of planning limbo. Month one is pure setup—roles, venue, and the intro page. Month two is proving the room works with two real sessions and starting the Library and the Arsenal. Month three is where we turn on a steady cadence, test paid offers, and approach the sponsors we agreed on.
+Each 30-day block has a clear exit gate so we don't drift into endless planning. Day 30 ends when roles, venue, dates, and the ExtraPlayer.ai front door are live. Day 60 ends when two real Vegas sessions have shipped demos and seeded the Library and the Arsenal. Day 90 ends with a recurring schedule, our first paid test, and real sponsor conversations backed by proof.
 
 ---
 
