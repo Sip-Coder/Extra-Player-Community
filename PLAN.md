@@ -34,7 +34,7 @@
 3. **Guest Lecturers & Community:** Speaker outreach (once approved), member welcome, and retention.
 4. **Intro App & Knowledge:** ExtraPlayer.ai onboarding flow, **the Library**, and **the Arsenal**.
 
-Governance and voting thresholds live in `docs/founding-charter.md`.
+Governance and voting thresholds live in `docs/founding-charter.md`. Use `presentation/founders-decision-sheet.md` at the founders' meetup to lock roles, ownership split questions, venue shortlist, first two dates, and the ExtraPlayer.ai handoff (backed by `research/las-vegas-ecosystem-and-calendar.md`).
 
 ## 3. ExtraPlayer.ai as the intro app
 

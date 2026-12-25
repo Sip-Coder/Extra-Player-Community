@@ -174,7 +174,7 @@ We have four natural lanes to divide: running sessions, leading partnerships and
 5. **Outreach list:** Which 2–3 venues, guest lecturers, or sponsors do we approve to contact first?
 
 **Speaker notes:**  
-This is the working slide. If we leave tonight with clear answers to these five questions, we can move straight into Day 1–30 execution tomorrow instead of scheduling another planning meeting. Let's take them one at a time and record what we agree on in `docs/`.
+This is the working slide. If we leave tonight with clear answers to these five questions, we can move straight into Day 1–30 execution tomorrow instead of scheduling another planning meeting. Let's walk through `presentation/founders-decision-sheet.md` one section at a time—including ownership split questions and clean Jan/Feb 2027 dates clear of CES (Jan 4–9) and Tech Alley (Jan 16, Feb 20)—and record what we agree on in `docs/`.
 
 ---
 
@@ -187,7 +187,10 @@ This is the working slide. If we leave tonight with clear answers to these five 
 - Confirm the ExtraPlayer.ai intro page checklist before Session #1 invites go out.
 - **Next founders' meetup:** Set the date and time before we wrap.
 
-**Research behind this deck:** [research/las-vegas-market-and-meetup.md](../research/las-vegas-market-and-meetup.md) has the Meetup.com comparison, venue candidates, and pricing benchmarks with sources.
+**Working sheet & research behind this deck:**
+- [presentation/founders-decision-sheet.md](founders-decision-sheet.md) — fillable decision sheet for roles, ownership split questions, venue shortlist, Jan/Feb 2027 dates, and the ExtraPlayer.ai handoff.
+- [research/las-vegas-market-and-meetup.md](../research/las-vegas-market-and-meetup.md) — Las Vegas Meetup.com comparison, venue rates, and pricing benchmarks.
+- [research/las-vegas-ecosystem-and-calendar.md](../research/las-vegas-ecosystem-and-calendar.md) — early-2027 Vegas calendar conflicts (CES Jan 4–9, Tech Alley 3rd Saturdays), local partner/speaker ecosystems, and Nevada LLC fee baseline.
 
 **Speaker notes:**  
 Let's lock owners and dates for each action item right now, put our next founders' check-in on the calendar, and capture tonight's decisions in the repo so everyone has the same record.
