@@ -2,6 +2,8 @@
 
 A ready-to-present 12-slide script for Jonathan's meetup with **Ruben, Alex, and Carter**.
 
+The same 12 slides are built into the 3D world app. Open the **Family** stage and choose **Pitch Deck** to present them beside the coffee-shop miniature, with Meetup.com citations, venue benchmarks, and collapsible speaker notes.
+
 - **Target length:** 15–20 minutes of walkthrough, followed by live founder decisions.
 - **Goal:** Align on what Extra Player Community is, how it makes money in Las Vegas, how sessions run, and leave the room with owners, dates, and next steps.
 - **Status:** Draft for founders' review. Pricing, roles, venue, dates, and outreach require founder agreement before anything goes out.

@@ -32,6 +32,12 @@
             <i data-lucide="moon"></i><span>Vegas Night</span>
           </button>
         </div>
+        <button class="glass" id="pitch-toggle" hidden aria-pressed="false" aria-label="Open founders' pitch deck" title="Founders' pitch deck">
+          <i data-lucide="presentation"></i><span>Pitch Deck</span>
+        </button>
+        <button class="glass round" id="mute" aria-label="Mute coffee shop music" aria-pressed="false" title="Mute coffee shop music">
+          <i data-lucide="volume-2"></i>
+        </button>
         <button class="glass round" id="full" aria-label="Enter fullscreen" title="Enter fullscreen">
           <i data-lucide="maximize"></i>
         </button>
@@ -41,6 +47,38 @@
       </div>
     </header>
     <main id="panel" aria-live="polite"></main>
+    <aside id="pitch" hidden aria-labelledby="pitch-title">
+      <div class="pitch-bar">
+        <div>
+          <div class="eyebrow" id="pitch-kicker">Founders' pitch</div>
+          <h2 id="pitch-title">Extra Player Community</h2>
+        </div>
+        <button class="round" id="pitch-close" aria-label="Close pitch deck" title="Close pitch deck (Esc)">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="pitch-body" id="pitch-body"></div>
+      <details id="pitch-notes">
+        <summary>Speaker Notes</summary>
+        <p id="pitch-notes-text"></p>
+      </details>
+      <div class="pitch-nav">
+        <button id="pitch-prev" aria-label="Previous slide" title="Previous slide">
+          <i data-lucide="chevron-left"></i>
+        </button>
+        <span id="pitch-indicator">1 / 12</span>
+        <label class="pitch-jump">
+          <span>Jump</span>
+          <select id="pitch-jump" aria-label="Jump to slide"></select>
+        </label>
+        <button id="pitch-next" aria-label="Next slide" title="Next slide">
+          <i data-lucide="chevron-right"></i>
+        </button>
+        <button class="primary" id="pitch-auto" aria-pressed="false" aria-label="Autoplay pitch deck" title="Autoplay pitch deck">
+          <i data-lucide="play"></i><span>Autoplay</span>
+        </button>
+      </div>
+    </aside>
     <aside class="camera">
       <div class="glass">
         <button aria-label="Zoom in" title="Zoom in" id="in"><i data-lucide="plus"></i></button>
@@ -82,9 +120,11 @@
       <h3>Explore five stages</h3>
       <p>
         Drag to orbit and pinch or scroll to zoom. Choose a stage below or use the arrow keys. Select a
-        <b>+</b> story pin to visit a team. Play scenario tours every story pin on the current stage. Use the
-        sliders beside Play scenario to direct a tour. Press H to
-        hide the interface and Esc to return.
+        <b>+</b> story pin to visit a team. Play scenario tours every story pin on the current stage. Play
+        full journey tours all 21 story pins from Family through Nation. Use the sliders beside Play scenario
+        to direct a tour. On the Family stage, open Pitch Deck to walk the 12-slide founders' presentation;
+        Autoplay advances the slides, arrow keys step them, and Esc closes the deck. Press H to hide the
+        interface and Esc to return.
       </p>
       <h3>Pick → Build → Show → Share → Repeat</h3>
       <p>

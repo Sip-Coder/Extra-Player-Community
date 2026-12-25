@@ -13,7 +13,7 @@ npm ci
 npm run dev
 ```
 
-Open `http://localhost:5173`. Drag to orbit, scroll or pinch to zoom, and choose **+** pins to read stories. Switch stages using the bottom controls or arrow keys. **Play scenario** starts a guided tour through every story pin on the current stage; the sliders beside it open the scenario director. Pick a stage and one of its scripted scenarios, inspect its goal and funding, then play or step through it. Use **H** for presentation mode and **Esc** to return. The world supports reduced motion and offers a reading view when WebGL 2 is unavailable.
+Open `http://localhost:5173`. Drag to orbit, scroll or pinch to zoom, and choose **+** pins to read stories. Switch stages using the bottom controls or arrow keys. **Play scenario** starts a guided tour through every story pin on the current stage; **Play full journey** tours all 21 story pins from Family through Nation, with a stage name and scene counter, pause, and manual stepping. The sliders beside Play scenario open the scenario director. Pick a stage and one of its scripted scenarios, inspect its goal and funding, then play or step through it. On the **Family** stage, **Pitch Deck** opens the 12-slide founders' presentation beside the 3D world: Autoplay advances slides with the matching 3D cues, arrow keys or Prev/Next step slides, the jumper skips ahead, Speaker Notes expand for Jonathan, and Esc closes the deck. Slide changes gently cue the coffee shop, coworking, Library, and later growth stages. A mute button in the top-right toolbar silences the original coffee-shop soundtrack, which rotates through 10 original pieces. Use **H** for presentation mode and **Esc** to return. The world supports reduced motion and offers a reading view when WebGL 2 is unavailable.
 
 `npm run build` produces a static `dist/` directory with relative asset paths, including local fonts. Use `npm run preview` to check it on port 4173. Both servers respect `PORT`. Only `dist/` is needed on a static host; no backend or external services are required. Obtain founder approval before public release.
 
@@ -56,7 +56,8 @@ Extra Player Community is its own standalone project, separate from ExtraPlayer.
 | `speakers/` | Guest lecturer brief and speaker planning |
 | `events/` | Las Vegas session run-of-show and meetup checklist |
 | `app/` | How ExtraPlayer.ai works as the intro app and onboarding hub |
-| `presentation/` | Slide-by-slide outline for the founders' meetup |
+| `presentation/` | Slide-by-slide outline for the founders' meetup; the same deck opens from the Family stage in the 3D world |
+| `research/` | Las Vegas Meetup.com, venue, and pricing research with source URLs |
 | `library/` | **the Library**: shared guides, notes, and learning resources |
 | `arsenal/` | **the Arsenal**: shared prompts, workflows, and reusable tools |
 

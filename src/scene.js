@@ -54,6 +54,7 @@ export function scene(canvas, onMove) {
     flight,
     transition,
     hidden = false,
+    pitching = false,
     framing = 0
   let last = 0,
     dirty = true,
@@ -76,7 +77,7 @@ export function scene(canvas, onMove) {
   let centerY = 0
   function frame(y) {
     centerY = y
-    const x = hidden || compact() ? 0 : innerWidth * 0.088
+    const x = hidden || compact() ? 0 : innerWidth * (pitching ? 0.2 : 0.088)
     camera.setViewOffset(innerWidth, innerHeight, -x, -y, innerWidth, innerHeight)
   }
   function resize() {
@@ -84,7 +85,16 @@ export function scene(canvas, onMove) {
     renderer.setSize(innerWidth, innerHeight, false)
     paintSky(sky, mood)
     if (framing !== null) fly(framing, true)
-    else frame(hidden ? 0 : active >= 0 && compact() ? -innerHeight * 0.16 : 0)
+    else
+      frame(
+        hidden
+          ? 0
+          : pitching && compact()
+            ? -innerHeight * 0.24
+            : active >= 0 && compact()
+              ? -innerHeight * 0.16
+              : 0,
+      )
     dirty = true
   }
   function fly(view = 0, snap = false) {
@@ -94,7 +104,11 @@ export function scene(canvas, onMove) {
     const target = new T.Vector3(...point)
     // Leave room below a close-up for the phone's story card, and a little
     // context on either side of the café's two outermost story anchors.
-    const y = hidden ? 0 : innerHeight * (compact() ? (focus ? -0.16 : 0.009) : -0.034)
+    const y = hidden
+      ? 0
+      : pitching && compact()
+        ? -innerHeight * 0.24
+        : innerHeight * (compact() ? (focus ? -0.16 : 0.009) : pitching ? -0.02 : -0.034)
     if (focus && index === 0) target.x *= 0.69
     const width = [13.1, 15.6, 18.6, 15.7, 16.6][index]
     const aspect = innerWidth / innerHeight
@@ -250,6 +264,10 @@ export function scene(canvas, onMove) {
       hidden = value
       resize()
     },
+    deck(value) {
+      pitching = value
+      resize()
+    },
   }
 }
 
@@ -270,5 +288,6 @@ function readingView() {
     fly() {},
     zoom() {},
     present() {},
+    deck() {},
   }
 }
