@@ -5,6 +5,8 @@ export default defineConfig({
   base: './',
   build: {
     rolldownOptions: {
+      // Ship the founders' deck alongside the 3D world on GitHub Pages.
+      input: { main: 'index.html', deck: 'presentation/founders-deck.html' },
       output: {
         codeSplitting: {
           groups: [

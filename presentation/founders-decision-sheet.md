@@ -61,6 +61,7 @@ All public rates below are verified in `research/las-vegas-market-and-meetup.md`
 
 **Verified early-2027 Vegas calendar guardrails** (see `research/las-vegas-ecosystem-and-calendar.md`):
 - **Avoid:** Mon Jan 4 – Sat Jan 9 (CES 2027), Sat Jan 16 (Tech Alley), Mon Jan 18 (MLK Day), Sat Feb 20 (Tech Alley).
+- **Heads-up (Meetup.com, Dec 28, 2026):** Vegas AI Lab for Small Business has an in-person session Wed Jan 13, 5:30 PM, so Thu Jan 14 is the cleaner mid-January pick.
 - **Clean Session #1 windows:** Wed Jan 13 / Thu Jan 14, Wed Jan 20 / Thu Jan 21, Wed Jan 27 / Thu Jan 28 (6:00–8:00 PM), or Sat Jan 23 / Sat Jan 30 (10:00 AM–12:00 PM).
 - **Clean Session #2 windows:** Wed Feb 3 / Thu Feb 4, Wed Feb 10 / Thu Feb 11, Wed Feb 17 / Thu Feb 18 (6:00–8:00 PM), or Sat Feb 6 / Sat Feb 13 / Sat Feb 27 (10:00 AM–12:00 PM).
 

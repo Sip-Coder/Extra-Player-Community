@@ -91,3 +91,9 @@ Member counts are Meetup's listed totals on Dec 24, 2026. "RSVPs" means Meetup's
 - Show that big Meetup member counts don't equal attendance.
 - Position pricing against free local meetups and paid online communities: start free or low-cost, then test paid passes.
 - Use the $30–$199/hr room range to show why a Venue Partner keeps Day 1 lean.
+
+## Dec 28, 2026 refresh (Meetup.com re-check)
+
+- **Las Vegas AI Meetup** now lists **495 members**; its Dec 19, 2026 "AI Meetup at TechAlley" (814 S 3rd St) shows **4 attendees**. Past 2026 events show 3–10. Source: [Las Vegas AI Meetup](https://www.meetup.com/las-vegas-ai-meetup/).
+- **Meetup's "AI events near Las Vegas" search (Dec 28, 2026):** many results are online webinars from Las Vegas-branded groups (for example Las Vegas AI Founders & Entrepreneurs Network, 9–13 attendees; Las Vegas AI Magnet Community; Las Vegas Tech, Entrepreneurship, AI. Careers, Funding, 1 attendee each). The in-person AI items found were **Vegas AI Lab for Small Business** on **Wed Jan 13, 2027, 5:30 PM** (3 attendees) and **staaake** CES side-event power walks on Jan 5 and Jan 9, 2027. Source: [Meetup AI events near Las Vegas](https://www.meetup.com/find/?keywords=AI&location=us--nv--Las%20Vegas&source=EVENTS).
+- **What it means for us:** the in-person, recurring, build-and-demo slot is still open. For Session #1, prefer **Thu Jan 14** over Wed Jan 13 to avoid overlapping Vegas AI Lab's in-person evening session.
