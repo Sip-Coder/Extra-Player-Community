@@ -10,6 +10,24 @@ table{border-collapse:collapse;width:100%;font-size:clamp(.85rem,1.8vw,1.05rem)}
 .notes{display:none;margin-top:1.5rem;border-left:3px solid #f2a541;padding:.6rem 1rem;background:#161a21;color:#cfc9bd;font-size:.95rem}body.shownotes .notes{display:block}
 nav{position:fixed;bottom:0;left:0;right:0;display:flex;gap:.5rem;justify-content:center;align-items:center;padding:.8rem;background:rgba(15,17,21,.92)}nav button{background:#1b1f27;color:#f3efe6;border:1px solid #2c323d;border-radius:10px;padding:.55rem 1rem;font-size:1rem}#n{min-width:4.5rem;text-align:center;color:#b9b3a7}
 @media print{nav{display:none}.slide{display:flex!important;page-break-after:always;min-height:auto;height:100vh}body{background:#0f1115;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+:root{--deck-nav:4.5rem}
+body.world-on{overflow:hidden}
+.slide.world{max-width:none;width:100%;margin:0;padding:0 0 var(--deck-nav);min-height:100vh;min-height:100dvh;height:100vh;height:100dvh;justify-content:flex-start;background:#201a28}
+.world-bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex:0 0 auto;padding:.45rem .7rem;background:#161a21;border-bottom:1px solid #2c323d;min-height:2.6rem}
+.world-bar strong{font-size:.92rem;font-weight:700;letter-spacing:.01em}
+.world-bar a{flex:0 0 auto;background:#1b1f27;border:1px solid #2c323d;border-radius:10px;padding:.4rem .75rem;text-decoration:none;font-size:.88rem;font-weight:600}
+.world-stage{position:relative;flex:1 1 auto;min-height:0;background:#201a28}
+.world-stage iframe{display:block;width:100%;height:100%;border:0;background:#201a28}
+.world-status{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#cfc9bd;font-size:.95rem;pointer-events:none}.world-status[hidden]{display:none}
+.slide.world .notes{position:absolute;left:.7rem;right:.7rem;bottom:.7rem;margin:0;z-index:2;max-height:38%;overflow:auto}
+.world-print{display:none}
+@media (max-width:640px){.world-bar{padding:.4rem .55rem}.world-bar strong{font-size:.84rem}.world-bar a{padding:.38rem .6rem;font-size:.8rem}}
+@media print{
+.slide.world{height:100vh;padding:6vh 7vw;justify-content:center;background:#0f1115}
+.world-live,.world-stage,iframe{display:none!important}
+.world-print{display:flex!important;flex-direction:column;justify-content:center}
+.slide.world .notes{position:static;max-height:none;margin-top:1.5rem}
+}
 </style></head><body>
 <section class="slide on" aria-label="Slide 1"><div class="k">Founders' Meetup · Draft for review</div><h1>Extra Player Community</h1><p class="lede">A for-profit, project-based local AI community in Las Vegas.</p><p class="sub">Build first. Local first. Built to last.</p><p class="foot">Founding team: Ruben · Alex · Carter · Jonathan</p><div class="notes"><b>Speaker notes:</b> Goal tonight: align on what Extra Player Community is, how it sustains itself in Las Vegas, and walk out with owners, dates, and next steps.</div></section>
 <section class="slide" aria-label="Slide 2"><div class="k">01 · Why we're here</div><h1>People don't need another AI lecture. They need a room to build in.</h1><div class="stats"><div><b>495</b><span>members in Las Vegas AI Meetup</span></div><div><b>4</b><span>attendees at its Dec 19, 2026 meetup</span></div><div><b>$0</b><span>dues at every local AI group we reviewed</span></div></div><ul><li>Most local AI groups are a talk, a demo, or networking. Big member lists, small rooms.</li><li>Many upcoming "Las Vegas" AI events on Meetup are online webinars, not in-person builds (Meetup search, Dec 28, 2026).</li><li>Hands-on nights exist (TensorWave's AI Builders, Softr Build Night), but they're vendor-run one-offs.</li></ul><div class="notes"><b>Speaker notes:</b> Las Vegas AI Meetup lists 495 members but its Dec 19 event shows 4 attendees; 2026 events ranged 3–10. The gap is a recurring, founder-run build night.</div></section>
@@ -24,11 +42,65 @@ nav{position:fixed;bottom:0;left:0;right:0;display:flex;gap:.5rem;justify-conten
 <section class="slide" aria-label="Slide 11"><div class="k">10 · Decide tonight</div><h1>Five calls before we leave the table</h1><ol><li><b>Roles:</b> who owns each lane?</li><li><b>Venue:</b> Venue Partner target + one paid backup (StartUpNV $60–$80/hr, Muze $99/hr, Corporate Coworking $75/hr workshop room, Library $30/hr).</li><li><b>Dates:</b> Session #1 mid/late Jan (Jan 14, 20–21, 27–28 evenings or Sat Jan 23/30 mornings); Session #2 in Feb. Avoid CES Jan 4–9 and Tech Alley Jan 16 / Feb 20.</li><li><b>Night 1 project:</b> one beginner build finishable in ~60 minutes.</li><li><b>ExtraPlayer.ai handoff:</b> what's live before invites, and by when.</li></ol><div class="notes"><b>Speaker notes:</b> Use presentation/founders-decision-sheet.md to record each call. Jan 13 already has an in-person Vegas AI Lab session (5:30 PM), so Jan 14 is the cleaner mid-week pick.</div></section>
 <section class="slide" aria-label="Slide 12"><div class="k">11 · Next steps</div><h1>Owners, dates, and our next check-in</h1><ul><li>Record tonight's decisions in <code>docs/</code> with date and sign-off.</li><li>One owner and target date per Day 1–30 action.</li><li>Confirm the ExtraPlayer.ai intro checklist 10–14 days before Session #1 invites.</li><li><b>Set the next founders' meetup before we wrap.</b></li></ul><div class="notes"><b>Speaker notes:</b> End on the calendar: next meetup date and time agreed in the room.</div></section>
 <section class="slide" aria-label="Slide 13"><div class="k">Sources</div><h1>Research behind this deck</h1><ul class="src"><li><a href="https://www.meetup.com/las-vegas-ai-meetup/">Las Vegas AI Meetup</a> (495 members; Dec 19, 2026: 4 attendees; checked Dec 28, 2026)</li><li><a href="https://www.meetup.com/find/?keywords=AI&location=us--nv--Las%20Vegas&source=EVENTS">Meetup AI events near Las Vegas</a> (checked Dec 28, 2026)</li><li><a href="https://www.techalley.org/group/tech-alley-las-vegas/discussion">Tech Alley Las Vegas</a></li><li><a href="https://startupnv.org/iic/">StartUpNV IIC</a> · <a href="https://muzeoffice.com/las-vegas-event-space">Muze Office</a> · <a href="https://corporatecowork.com/">Corporate Coworking</a> · <a href="https://thelibrarydistrict.org/rental-facilities/">LVCC Library District</a></li><li><a href="https://aifunnelinsider.com/skool-community-price-index/">Skool Community Price Index 2026</a> · <a href="https://www.aibuilderclub.com/pricing">AI Builder Club pricing</a></li><li>Full notes: <code>research/las-vegas-market-and-meetup.md</code>, <code>research/las-vegas-ecosystem-and-calendar.md</code></li></ul><div class="notes"><b>Speaker notes:</b> Every number in the deck traces to one of these pages.</div></section>
-<nav><button id="p" aria-label="Previous">‹</button><span id="n"></span><button id="x" aria-label="Next">›</button><button id="t">Notes</button></nav>
+<section class="slide world" id="world-slide" aria-label="Slide 14">
+<div class="world-live">
+<div class="world-bar"><strong>Extra Player 3D world</strong><a id="world-full" href="../index.html" target="_blank" rel="noopener noreferrer">Open full screen</a></div>
+</div>
+<div class="world-stage" id="world-stage">
+<p class="world-status" id="world-status">The 3D world loads on this slide.</p>
+<iframe id="world-frame" title="Interactive Extra Player 3D world" allow="autoplay; fullscreen" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<div class="notes"><b>Speaker notes:</b> Close on the live Extra Player growth world. Drag to orbit the coffee-shop miniature, then walk Family through Nation. ExtraPlayer.ai stays the intro app to Jack In; recaps go to the Library and reusable tools to the Arsenal.</div>
+</div>
+<div class="world-print">
+<div class="k">12 · The 3D world</div>
+<h1>Explore the Extra Player growth world</h1>
+<p class="lede">A live miniature of the community, from a Las Vegas coffee shop to a national summit.</p>
+<ul>
+<li>People and AI agents Jack In together, build real projects, and share what they learn.</li>
+<li>Five growth stages: Family, Tribe, Village, City, and Nation.</li>
+<li>Session recaps go into the Library; reusable tools go into the Arsenal.</li>
+</ul>
+<p class="fine">Print this page as a handout, then open the live 3D presentation: <a href="../index.html">../index.html</a></p>
+</div>
+</section>
+<nav><button id="p" aria-label="Previous">‹</button><span id="n" tabindex="-1"></span><button id="x" aria-label="Next">›</button><button id="t">Notes</button></nav>
 <script>
 const S=[...document.querySelectorAll('.slide')];let i=Math.max(0,Math.min(S.length-1,(parseInt(location.hash.slice(1))||1)-1));
-function go(j){i=Math.max(0,Math.min(S.length-1,j));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('n').textContent=(i+1)+' / '+S.length;history.replaceState(null,'','#'+(i+1));}
+const WORLD=S.length-1;const frame=document.getElementById('world-frame');const status=document.getElementById('world-status');const WORLD_SRC='../index.html';
+let worldTouch=false;let keysBound=false;
+function worldReady(){const src=frame.getAttribute('src')||'';return src===WORLD_SRC||/(^|\/)index\.html(?:$|\?)/.test(src)||/\/index\.html(?:$|\?)/.test(frame.src);}
+function onWorldKey(e){if(['ArrowRight',' ','PageDown','ArrowLeft','PageUp','n'].includes(e.key)){e.preventDefault();e.stopImmediatePropagation();onDeckKey(e);}}
+function bindWorldKeys(){
+  if(keysBound||!worldReady())return;
+  try{
+    const win=frame.contentWindow;if(!win)return;
+    win.addEventListener('keydown',onWorldKey,true);keysBound=true;
+  }catch(err){}
+}
+function loadWorld(){
+  if(worldReady()){bindWorldKeys();return;}
+  keysBound=false;status.hidden=false;status.textContent='Loading the Extra Player 3D world…';
+  frame.setAttribute('src',WORLD_SRC);
+}
+function unloadWorld(){
+  if(!frame.getAttribute('src')||frame.getAttribute('src')==='about:blank')return;
+  keysBound=false;frame.src='about:blank';status.hidden=false;status.textContent='The 3D world loads on this slide.';
+  if(document.activeElement===frame)frame.blur();
+  document.getElementById('n').focus();
+}
+frame.addEventListener('load',()=>{
+  if(!worldReady())return;
+  status.hidden=true;bindWorldKeys();
+});
+function go(j){i=Math.max(0,Math.min(S.length-1,j));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('n').textContent=(i+1)+' / '+S.length;history.replaceState(null,'','#'+(i+1));document.body.classList.toggle('world-on',i===WORLD);if(i===WORLD)loadWorld();else unloadWorld();}
 document.getElementById('p').onclick=()=>go(i-1);document.getElementById('x').onclick=()=>go(i+1);document.getElementById('t').onclick=()=>document.body.classList.toggle('shownotes');
-addEventListener('keydown',e=>{if(['ArrowRight',' ','PageDown'].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);if(e.key==='n')document.body.classList.toggle('shownotes');});
-let sx=null;addEventListener('touchstart',e=>sx=e.touches[0].clientX);addEventListener('touchend',e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)go(i+(d<0?1:-1));sx=null;});go(i);
+function onDeckKey(e){if(['ArrowRight',' ','PageDown'].includes(e.key)){if(e.key===' ')e.preventDefault();go(i+1);}if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);if(e.key==='n')document.body.classList.toggle('shownotes');}
+addEventListener('keydown',onDeckKey);
+function fromWorld(e){const t=e.target;return !!(t&&(t.id==='world-frame'||t.id==='world-stage'||t.id==='world-slide'||(t.closest&&t.closest('#world-slide'))));}
+let sx=null;
+addEventListener('touchstart',e=>{worldTouch=fromWorld(e);if(worldTouch){sx=null;return;}sx=e.touches[0].clientX},{passive:true});
+addEventListener('touchend',e=>{if(worldTouch){worldTouch=false;sx=null;return;}if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)go(i+(d<0?1:-1));sx=null;});
+addEventListener('touchcancel',()=>{worldTouch=false;sx=null;});
+addEventListener('hashchange',()=>{const next=Math.max(0,Math.min(S.length-1,(parseInt(location.hash.slice(1))||1)-1));if(next!==i)go(next);});
+go(i);
 </script></body></html>
