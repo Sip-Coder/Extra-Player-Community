@@ -79,6 +79,7 @@ Member counts are Meetup's listed totals on Dec 24, 2026. "RSVPs" means Meetup's
 | Paid online AI communities (Skool) | Median $67/month across 23 paid communities; range $9–$349 | [Skool Community Price Index 2026](https://aifunnelinsider.com/skool-community-price-index/) |
 | AI Builder Club (online builder community) | $37/month, or $289/year ($24/month) | [AI Builder Club pricing](https://www.aibuilderclub.com/pricing) |
 | Local meetup sponsorship (developer events) | About $500–$5,000 per local meetup | [Studio1 developer event marketing, citing DevRel Almanac](https://www.studio1hq.com/blog/developer-event-marketing) |
+| Typical small-meetup sponsorship (organizer view) | Most companies expect under $500, usually $250–$300 | [Michelle Bakels, Getting Meetup Sponsors](https://michellebakels.hashnode.dev/getting-meetup-sponsors) (added Dec 29, 2026; see `research/sponsor-package-benchmarks.md`) |
 | Community sponsorship in kind | Zenphi sponsors food for local, community-run tech events in exchange for a mention, a receipt, and a rough headcount | [Zenphi community sponsorship](https://zenphi.com/community-sponsorship/) |
 | Meetup organizer cost | Standard from $29.99/month; Pro from $55/group/month | [Meetup help](https://help.meetup.com/hc/en-us/articles/28677808413197-Organizer-subscription-prices-overview) |
 | Local room cost for 2 hours | About $60 (library) to $400 (Muze event space); StartUpNV small room evenings $160 | Calculated from Section 5 rates |

@@ -26,7 +26,7 @@ Assign one primary owner per lane (day-to-day calls belong to the lane owner; sh
 
 ## 2. Ownership Split, Entity & Seed Budget Questions
 
-Discuss and answer these five questions before collecting revenue or signing any venue/sponsor agreement:
+Discuss and answer these six questions before collecting revenue or signing any venue/sponsor agreement:
 
 | # | Decision Question | Options to Consider | Agreed Call / Next Step |
 | --- | --- | --- | --- |
@@ -35,6 +35,7 @@ Discuss and answer these five questions before collecting revenue or signing any
 | **2C** | **Standalone entity timing** | Wait until after Sessions #1–2 validation **vs.** form Nevada LLC before collecting paid passes/sponsors *(Baseline NV state filing: $425 initial — $75 Articles + $150 Initial List + $200 State Business License; $350/yr renewal)* | |
 | **2D** | **Initial seed budget** | Each founder chips in **$________** (or $0 cash until Venue Partner / sponsor covers hard costs) | |
 | **2E** | **ExtraPlayer.ai IP & usage boundary** | Confirm in writing that ExtraPlayer.ai remains separate and is licensed/used strictly as the intro app while Extra Player Community owns its brand, member list, **the Library**, and **the Arsenal** | |
+| **2F** | **Sessions 1–2 sponsor policy** | Sponsor-free **vs.** one $250–$500 or in-kind Session Sponsor (logo on slides and RSVP page, thank-you post, Library recap mention); default to no attendee list for sponsors *(see `research/sponsor-package-benchmarks.md`)* | |
 
 ---
 
